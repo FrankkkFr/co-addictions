@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Understanding Addiction · Restitution</title>
+<style>
+:root{color:#152a42;background:#edf3fa;font:17px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0}header{background:#173c68;color:white;border-bottom:5px solid #f4cd57;padding:.8rem 1rem}
+header span,main{max-width:720px;margin:auto}header span{display:block;font-size:.83rem;font-weight:650}
+main{padding:1rem}article{background:white;border:1px solid #c6d5e5;border-radius:12px;padding:clamp(1rem,4vw,2rem);margin:.5rem 0 1.5rem}
+h1,h2,h3{line-height:1.2;color:#173c68}h1{margin-top:0;font-size:clamp(1.65rem,6vw,2.4rem)}h2{font-size:1.25rem}
+p{margin:.65rem 0}.notice{background:#fff1b9;padding:.65rem .85rem;border-radius:6px}
+button{font:inherit;font-weight:650;background:#173c68;color:white;border:0;border-radius:7px;min-height:44px;padding:.65rem 1rem;cursor:pointer;margin-top:.7rem}
+button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #926500;outline-offset:3px}
+fieldset{padding:0;border:0;margin:0}legend{font-weight:700;padding:0;margin:.5rem 0}
+label{display:flex;align-items:flex-start;gap:.7rem;border:1px solid #b8cbe0;border-radius:7px;padding:.75rem;margin:.5rem 0;cursor:pointer}
+label:has(input:checked){background:#fff1b9;border-color:#946a00}input{accent-color:#173c68;margin:.28rem 0;flex:none;width:1rem;height:1rem}
+progress{width:100%;accent-color:#173c68}.meta{display:flex;justify-content:space-between;gap:1rem;font-variant-numeric:tabular-nums}
+.score{font-size:2rem;font-weight:750;color:#173c68}ul,ol{padding-left:1.3rem}li{margin:.4rem 0}
+summary{cursor:pointer;font-weight:650;margin-top:1rem;color:#173c68} [hidden]{display:none!important}
+</style>
+<header><span>PREMIÈRE · ETLV · SMARTPHONES AND HEALTH</span></header>
+<main>
+<article id="intro">
+<h1>Understanding Addiction</h1>
+<p>Restitution en français d’une vidéo en anglais.</p>
+<p class="notice">20 questions · une seule réponse par question · note sur 20</p>
+<p>Regarde la vidéo avec ton professeur. Quand la restitution commence, choisis une réponse et valide pour passer à la question suivante. Tu disposes de 16 minutes. Ta note et le corrigé s’affichent à la fin.</p>
+<button id="start" type="button">Commencer le QCM</button>
+</article>
+<article id="quiz" hidden>
+<div class="meta"><span id="position"></span><span id="clock" role="timer" aria-label="Temps restant"></span></div>
+<progress id="progress" max="20" value="0" aria-label="Progression"></progress>
+<h2 id="part" tabindex="-1"></h2>
+<form id="form"><fieldset><legend id="prompt"></legend><div id="options"></div></fieldset><button id="submit" disabled>Valider et continuer</button></form>
+</article>
+<article id="result" hidden>
+<h1 id="resultTitle" tabindex="-1">Ta note</h1>
+<p id="score" class="score"></p><p id="completion"></p>
+<ul id="breakdown"></ul>
+<details><summary>Voir le corrigé</summary><ol id="review"></ol></details>
+</article>
+</main>
+<script src="quiz.js" defer></script>
+</html>
