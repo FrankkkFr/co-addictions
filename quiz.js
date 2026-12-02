@@ -1,34 +1,34 @@
 'use strict';
 
 const sections = [
-  'Contexte et situation d’énonciation',
-  'Contenu et réseaux de sens',
-  'Stratégies de communication',
+  'Contexte · 5 points',
+  'Contenu · 9 points',
+  'But et choix du narrateur · 6 points',
 ];
 
 const bank = [
-  [0, 'De quel type de document s’agit-il principalement ?', 'Une vidéo explicative sur l’addiction.', 'Le témoignage direct d’un adolescent qui raconte son parcours.', 'Un reportage sur une étude consacrée aux jeux vidéo.'],
-  [0, 'Quelle question la vidéo pose-t-elle au début ?', 'Comment distinguer une activité qu’on aime beaucoup d’une addiction ?', 'Pourquoi les jeux vidéo plaisent-ils davantage aux adolescents ?', 'Comment savoir si une activité améliore les résultats scolaires ?'],
-  [0, 'Qui est Tony dans la vidéo ?', 'Un jeune qui aime les jeux vidéo et dont l’histoire illustre le sujet.', 'Un conseiller qui présente les situations qu’il rencontre au travail.', 'Un journaliste qui enquête sur les habitudes des joueurs.'],
-  [0, 'Quels types d’addiction la vidéo distingue-t-elle ?', 'L’addiction à une substance et l’addiction liée à un comportement.', 'L’addiction vécue seul et l’addiction vécue en groupe.', 'L’addiction qui commence à l’école et celle qui commence à l’âge adulte.'],
-  [0, 'Quel rôle la voix qui s’adresse au public joue-t-elle ?', 'Elle guide le public par des questions, des exemples et des explications.', 'Elle interroge Tony pour recueillir son témoignage en direct.', 'Elle fait débattre les parents de Tony et son conseiller.'],
+  [0, 'Quel est le type de document ?', 'Une vidéo explicative.', 'Une interview filmée.', 'Un reportage d’actualité.'],
+  [0, 'Quel est le sujet principal de la vidéo ?', 'L’addiction.', 'Le manque de sommeil.', 'Les résultats scolaires.'],
+  [0, 'Qui donne les explications tout au long de la vidéo ?', 'Un narrateur qui s’adresse au public.', 'Tony qui raconte sa propre histoire.', 'Les parents de Tony qui répondent à des questions.'],
+  [0, 'De quel aliment le narrateur parle-t-il dans sa toute première question ?', 'Du chocolat.', 'De la glace.', 'Des bonbons.'],
+  [0, 'Quelle activité Tony pratique-t-il tous les jours au début de son histoire ?', 'Il joue aux jeux vidéo.', 'Il regarde des vidéos en ligne.', 'Il discute sur les réseaux sociaux.'],
 
-  [1, 'Quels sont les trois signes présentés ?', 'Penser sans cesse à la pratique, avoir du mal à s’arrêter et continuer malgré les conséquences.', 'Pratiquer tous les jours, préférer cette activité et se fixer des objectifs plus difficiles.', 'Se sentir fatigué, avoir envie de changer d’activité et demander conseil.'],
-  [1, 'Que se passe-t-il au début de l’histoire de Tony ?', 'Ses résultats se maintiennent, mais il fait moins de devoirs.', 'Ses résultats baissent, alors il se met à faire davantage de devoirs.', 'Il garde ses habitudes de travail, mais il cesse de voir ses amis.'],
-  [1, 'Pourquoi Tony est-il épuisé à l’école ?', 'Il se couche de plus en plus tard pour jouer.', 'Il se lève de plus en plus tôt pour terminer ses devoirs.', 'Il reste à l’école plus tard pour rattraper ses cours.'],
-  [1, 'Comment Tony réagit-il quand ses parents lui demandent de jouer moins ?', 'Il se met très en colère, ce qui ne lui ressemble pas.', 'Il se montre soulagé et demande à ses parents de l’aider.', 'Il accepte de réduire son temps de jeu, mais continue de jouer en cachette.'],
-  [1, 'Quel changement finit par conduire ses parents à chercher de l’aide ?', 'Tony commence à sécher les cours.', 'Tony commence à changer de groupe d’amis.', 'Tony commence à refuser les jeux auxquels il jouait avant.'],
-  [1, 'Comment la situation de Tony évolue-t-elle ensuite ?', 'Il parle à un conseiller et retrouve progressivement un équilibre.', 'Il arrête de jouer du jour au lendemain dès le premier entretien.', 'Il décide de changer d’école et améliore aussitôt ses résultats.'],
-  [1, 'Quelles raisons peuvent pousser quelqu’un à commencer, d’après la vidéo ?', 'Vouloir s’intégrer à un groupe ou atténuer une souffrance.', 'Vouloir rester seul ou mieux réussir à l’école.', 'Chercher à rester éveillé ou à améliorer ses capacités de concentration.'],
-  [1, 'Comment la vidéo explique-t-elle que l’arrêt puisse devenir difficile ?', 'Le cerveau s’habitue progressivement à la substance ou à l’activité.', 'Le cerveau réagit uniquement au moment où la personne décide de s’arrêter.', 'Le cerveau s’habitue surtout aux conseils donnés par l’entourage.'],
-  [1, 'Vers quelle aide la vidéo oriente-t-elle le public ?', 'Parler à un conseiller et se laisser du temps pour changer.', 'Se fixer seul une date d’arrêt et attendre la fin de la difficulté.', 'Demander à ses proches de choisir une autre activité à sa place.'],
+  [1, 'Quels sont les deux types d’addiction cités par le narrateur ?', 'L’addiction à une substance et l’addiction à un comportement.', 'L’addiction au travail et l’addiction aux études.', 'L’addiction aux jeux en ligne et l’addiction aux réseaux sociaux.'],
+  [1, 'Quels sont les trois signes d’addiction donnés dans la vidéo ?', 'Y penser sans cesse, avoir du mal à s’arrêter et continuer malgré les conséquences.', 'Pratiquer tous les jours, y prendre du plaisir et en parler souvent à ses amis.', 'Se sentir fatigué, s’ennuyer à l’école et chercher une nouvelle activité.'],
+  [1, 'Qu’est-ce qui change d’abord dans le travail scolaire de Tony ?', 'Il fait moins de devoirs.', 'Ses notes baissent brusquement.', 'Il arrête tout de suite d’aller en cours.'],
+  [1, 'Pourquoi Tony est-il épuisé à l’école ?', 'Il se couche de plus en plus tard pour jouer.', 'Il se lève de plus en plus tôt pour jouer.', 'Il passe ses nuits à rattraper ses devoirs.'],
+  [1, 'Comment Tony réagit-il quand ses parents lui demandent de jouer moins ?', 'Il se met très en colère.', 'Il propose de diminuer son temps de jeu.', 'Il dit qu’il aimerait arrêter complètement.'],
+  [1, 'Quel changement dans la vie scolaire de Tony pousse ses parents à chercher de l’aide ?', 'Il commence à sécher les cours.', 'Il demande à changer de classe.', 'Il se dispute avec un autre élève.'],
+  [1, 'Qu’arrive-t-il à Tony après avoir parlé à un conseiller ?', 'Il retrouve peu à peu un équilibre et se rapproche de son entourage.', 'Il se sent mieux dès le premier entretien et arrête aussitôt de jouer.', 'Il améliore ses notes, mais reste éloigné de son entourage.'],
+  [1, 'Quelles raisons le narrateur donne-t-il pour expliquer pourquoi certaines personnes commencent ?', 'Elles cherchent à s’intégrer à un groupe ou à atténuer une souffrance.', 'Elles veulent mieux réussir à l’école ou se faire remarquer par leurs parents.', 'Elles veulent passer plus de temps seules ou éviter de s’endormir.'],
+  [1, 'Selon la vidéo, pourquoi devient-il plus difficile d’arrêter avec le temps ?', 'Le cerveau s’habitue à la substance ou à l’activité.', 'L’activité cesse de procurer du plaisir dès la première fois.', 'Le cerveau réagit seulement au moment où la personne décide d’arrêter.'],
 
-  [2, 'Pourquoi la vidéo commence-t-elle par une plaisanterie sur le chocolat ?', 'Pour partir d’une expression familière et introduire le sens plus sérieux de l’addiction.', 'Pour annoncer que l’alimentation sera le sujet principal du document.', 'Pour montrer que les aliments ont les mêmes effets que les jeux vidéo.'],
-  [2, 'Qu’apporte l’histoire de Tony à l’explication ?', 'Elle montre comment les difficultés se manifestent et s’accumulent dans la vie quotidienne.', 'Elle permet de comparer les habitudes de deux adolescents.', 'Elle sert à montrer comment un conseiller interroge les parents.'],
-  [2, 'Pourquoi préciser que cette colère ne ressemble pas à Tony ?', 'Pour faire ressortir un changement dans son comportement habituel.', 'Pour présenter Tony comme quelqu’un qui se met souvent en colère.', 'Pour montrer que ses parents étaient en désaccord sur la conduite à tenir.'],
-  [2, 'À quoi sert l’exemple de la glace dans le passage sur le cerveau ?', 'À partir d’un plaisir familier pour introduire l’idée de circuits du plaisir.', 'À conseiller un aliment pour remplacer une habitude difficile à arrêter.', 'À établir un classement entre les activités qui procurent le plus de plaisir.'],
-  [2, 'Quel effet cherche la phrase adressée au public « you’re not alone » ?', 'Rassurer les personnes concernées et les encourager à chercher du soutien.', 'Expliquer que les amis de Tony connaissent tous les mêmes difficultés.', 'Inviter le public à comparer ses habitudes à celles de Tony.'],
-  [2, 'Quelle idée résume le mieux la fin de la vidéo ?', 'Retrouver un équilibre est possible avec de l’aide et du temps.', 'Le principal objectif de l’aide est d’améliorer les notes à l’école.', 'Il suffit de trouver une autre activité qui procure autant de plaisir.'],
+  [2, 'Quel est le but principal de la vidéo ?', 'Aider à reconnaître une addiction, à comprendre pourquoi il est difficile d’arrêter et à savoir vers qui se tourner.', 'Convaincre les adolescents d’arrêter complètement les jeux vidéo.', 'Présenter les résultats d’une enquête sur les habitudes des joueurs.'],
+  [2, 'Pourquoi le narrateur commence-t-il par une plaisanterie sur le chocolat ?', 'Pour partir d’une expression familière et introduire un sujet sérieux.', 'Pour annoncer un classement des aliments qui créent une dépendance.', 'Pour expliquer pourquoi Tony a du mal à changer son alimentation.'],
+  [2, 'Pourquoi le narrateur raconte-t-il l’histoire de Tony ?', 'Pour montrer, avec un exemple concret, comment les difficultés peuvent s’accumuler.', 'Pour montrer comment un conseiller mène un entretien avec des parents.', 'Pour comparer les habitudes de Tony avec celles des autres élèves.'],
+  [2, 'Pourquoi le narrateur prend-il l’exemple de la glace dans le passage sur le cerveau ?', 'Pour illustrer la réaction du cerveau à une expérience agréable.', 'Pour suggérer un aliment qui aide à arrêter de jouer.', 'Pour comparer les effets du sucre avec ceux du manque de sommeil.'],
+  [2, 'Pourquoi le narrateur dit-il « you’re not alone » à la fin ?', 'Pour rassurer les personnes qui ont du mal à s’arrêter.', 'Pour dire que tous les amis de Tony ont le même problème.', 'Pour expliquer que Tony joue toujours avec d’autres personnes.'],
+  [2, 'Quel message le narrateur veut-il laisser à la fin ?', 'Avec de l’aide et du temps, il est possible de retrouver un équilibre.', 'Une fois qu’on a reconnu le problème, on peut s’arrêter immédiatement.', 'Pour s’en sortir, il suffit de remplacer l’activité par une autre.'],
 ];
 
 const byId = id => document.getElementById(id);
